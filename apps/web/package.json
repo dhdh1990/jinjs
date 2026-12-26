@@ -1,0 +1,1 @@
+{"name":"web","private":true,"scripts":{"dev":"next dev --webpack","build":"next build --webpack"},"dependencies":{"next":"^16","react":"19.2.0","react-dom":"19.2.0","shared-jinjs":"*","@supabase/supabase-js":"^2"},"devDependencies":{"@types/node":"^24","@types/react":"~19.2.0","typescript":"~5.9.2","tailwindcss":"^4","@tailwindcss/postcss":"^4"}}
